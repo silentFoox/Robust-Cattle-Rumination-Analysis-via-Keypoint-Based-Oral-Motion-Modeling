@@ -1,6 +1,8 @@
 # Robust cattle rumination analysis via keypoint-based oral motion modeling
 
-We estimate chewing counts and rumination duration from single-view video by combining eight distances between seven mouth keypoints. Each distance is weighted by the confidence scores of its two endpoints.
+We model cattle mouth motion in single-view videos using seven keypoints. We combine eight pairwise distances into a single signal, weighting each distance by the confidence scores of its two endpoints.
+
+[Core code](Code/cattle_motion_core/)
 
 ## Video results
 
@@ -29,19 +31,6 @@ With all eight pairs fixed, horizontal flip fusion reduced the mean chewing coun
 | SCRC-ResBlock only | 64.61% | 69.81% | 4.513M | 0.642 |
 | SLSKBlock only | 63.97% | 69.09% | 5.223M | 0.663 |
 | **SCRC-ResBlock + SLSKBlock** | **65.21%** | **69.94%** | 4.514M | 0.642 |
-
-## Code
-
-This repository contains the [core modules](Code/cattle_motion_core/) without training scripts or model weights.
-
-To count chews from an MMPose prediction file, run this example from the repository root with NumPy and SciPy.
-
-```python
-from Code.cattle_motion_core.sequence import count, extract
-
-values, weights, _, _ = extract("prediction.json")
-print(count(values, weights))
-```
 
 ## Dataset
 
