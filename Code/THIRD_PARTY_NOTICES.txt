@@ -1,0 +1,16 @@
+MMPose / OpenMMLab
+-----------------
+The symmetric SimCC response mapping and averaging in fusion.py are adapted
+from MMPose's flip_vectors utility and RTMCCHead.predict implementation.
+Copyright (c) OpenMMLab. All rights reserved.
+The original Apache-2.0 license is included as LICENSE-MMPose.txt.
+The adaptation exposes standalone functions and adds input validation.
+
+model.py subclasses MMPose RTMCCHead and BaseCocoStyleDataset and MMDetection
+CSPNeXt; their framework implementations remain external dependencies.
+
+Project modules
+---------------
+SCRC/SLSK and sequence-processing functions belong to the cattle mouth-motion
+project implementation. This bundle does not assign a new license to project
+code or its third-party building blocks.
