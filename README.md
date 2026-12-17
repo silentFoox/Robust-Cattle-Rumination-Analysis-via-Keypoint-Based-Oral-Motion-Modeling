@@ -30,7 +30,7 @@ With all eight pairs fixed, horizontal flip fusion reduced the mean chewing coun
 | Baseline | 63.08% | 68.63% | 5.222M | 0.663 |
 | SCRC-ResBlock only | 64.61% | 69.81% | 4.513M | 0.642 |
 | SLSKBlock only | 63.97% | 69.09% | 5.223M | 0.663 |
-| **SCRC-ResBlock + SLSKBlock** | **65.21%** | **69.94%** | 4.514M | 0.642 |
+| **SCRC-ResBlock + SLSKBlock** | **65.44%** | **69.94%** | 4.514M | 0.642 |
 
 ## Dataset
 
